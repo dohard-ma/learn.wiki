@@ -1,6 +1,6 @@
-Welcome to the learn wiki!
+学习笔记
 
-- typescript
+- [typescript](./typescript/index.md)
 - nodejs
 - vue2
 - vue3
@@ -10,7 +10,7 @@ Welcome to the learn wiki!
 - react17
   - fl
 - 前端性能优化
-- 前端设计模式
+- [前端设计模式](./前端设计模式/index.md)
 - jest
 - eslint
 - 文件切片上传
